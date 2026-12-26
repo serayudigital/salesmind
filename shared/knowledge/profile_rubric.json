@@ -1,0 +1,30 @@
+{
+  "deal_rubric": [
+    {
+      "criterion": "Account matches the ICP and disqualifiers were checked",
+      "id": "fit_evidence",
+      "weight": 20
+    },
+    {
+      "criterion": "Problem stated in the buyer's words, with its cost owned by them",
+      "id": "problem_named",
+      "weight": 25
+    },
+    {
+      "criterion": "Proof is real, consented and dated",
+      "id": "proof_consented",
+      "weight": 20
+    },
+    {
+      "criterion": "One small, answerable next step with an owner and date",
+      "id": "next_step_small",
+      "weight": 20
+    },
+    {
+      "criterion": "Price shape, limits and disclosure visible before signature",
+      "id": "honesty",
+      "weight": 15
+    }
+  ],
+  "note": "Weights sum to 100. A rubric for judging a deal or draft before it ships, not a close model."
+}

@@ -1,0 +1,17 @@
+{
+  "checks": [
+    "identity consistent everywhere",
+    "proof consented and dated",
+    "price story consistent",
+    "contact path honest",
+    "opt-out honored"
+  ],
+  "layer": "seo",
+  "question": "How is the seller found and checked before the first call?",
+  "rules": [
+    "Buyers research sellers before replying: profile, site and proof must agree with the message.",
+    "Case studies describe consented facts only; logos are permission, not decoration.",
+    "Pricing pages and proposals tell the same price story, or the difference is explained.",
+    "Searchable proof beats claims: named customers, dated results, honest limits."
+  ]
+}

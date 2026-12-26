@@ -1,0 +1,35 @@
+{
+  "families": [
+    {
+      "example": "Your second warehouse opened in March - stock counts across two sites are usually where spreadsheets break",
+      "id": "specific_observation",
+      "pattern": "A true, checkable observation about the account, then the problem it suggests"
+    },
+    {
+      "example": "How does the team reconcile invoices when a delivery arrives short?",
+      "id": "problem_question",
+      "pattern": "The buyer's problem as a question they can answer in one line"
+    },
+    {
+      "example": "What a missed delivery slot costs, and who currently absorbs it",
+      "id": "cost_truth",
+      "pattern": "The cost question with its variables named, no invented savings"
+    },
+    {
+      "example": "A distributor your size cut recounts; happy to share how, if useful",
+      "id": "peer_proof",
+      "pattern": "A consented peer result, named and dated, offered as a conversation"
+    },
+    {
+      "example": "Rani suggested I ask how you handle returns during peak weeks",
+      "id": "referral",
+      "pattern": "A real mutual connection, named with their permission"
+    },
+    {
+      "example": "I mapped the three checks your team runs before dispatch - want the one-pager?",
+      "id": "small_offer",
+      "pattern": "A bounded, useful artifact instead of a meeting ask"
+    }
+  ],
+  "note": "Opening families, not formulas. A family earns its place from the team's own reply data in shared/templates/hook-bank.md."
+}

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "description": "Open-source AI agent skills by Serayu Digital",
+  "name": "serayu-mind",
+  "owner": {
+    "name": "Serayu Digital",
+    "url": "https://github.com/serayudigital"
+  },
+  "plugins": [
+    {
+      "category": "productivity",
+      "description": "Sales intelligence and agent skills: a brand-memory-backed orchestrator, seven-dimension scoring, ICP and qualification, honest outreach, discovery, proposals, pipeline and forecast from your own numbers, and a quality control pipeline.",
+      "homepage": "https://github.com/serayudigital/salesmind",
+      "name": "salesmind",
+      "source": "./"
+    }
+  ]
+}

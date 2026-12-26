@@ -1,0 +1,167 @@
+{
+  "dimensions": [
+    {
+      "components": [
+        {
+          "criterion": "Account matches the ICP on evidence, not hope.",
+          "id": "icp_match",
+          "weight": 40
+        },
+        {
+          "criterion": "The reader owns the problem or can name who does.",
+          "id": "right_person",
+          "weight": 35
+        },
+        {
+          "criterion": "Budget shape, timing and no-fit reasons were checked.",
+          "id": "disqualifiers_checked",
+          "weight": 25
+        }
+      ],
+      "id": "fit",
+      "name": "Fit",
+      "summary": "The right account, the right person, no disqualifier ignored.",
+      "weight": 15
+    },
+    {
+      "components": [
+        {
+          "criterion": "Problem stated in the buyer's own words.",
+          "id": "problem_named",
+          "weight": 40
+        },
+        {
+          "criterion": "Cost of the problem is the buyer's number or flagged.",
+          "id": "cost_owned",
+          "weight": 35
+        },
+        {
+          "criterion": "The why-now trigger is observed and true.",
+          "id": "trigger_true",
+          "weight": 25
+        }
+      ],
+      "id": "problem",
+      "name": "Problem",
+      "summary": "The buyer's problem, in their words, with its cost.",
+      "weight": 20
+    },
+    {
+      "components": [
+        {
+          "criterion": "Customers, logos and results are consented and dated.",
+          "id": "proof_consented",
+          "weight": 40
+        },
+        {
+          "criterion": "What the offer does not do is said before signature.",
+          "id": "limits_named",
+          "weight": 30
+        },
+        {
+          "criterion": "Referral, affiliate or sponsored interest disclosed in place.",
+          "id": "disclosure",
+          "weight": 30
+        }
+      ],
+      "id": "trust",
+      "name": "Trust",
+      "summary": "Proof consented, limits named, disclosure in place.",
+      "weight": 15
+    },
+    {
+      "components": [
+        {
+          "criterion": "Relevance lands in the first two lines.",
+          "id": "first_lines",
+          "weight": 40
+        },
+        {
+          "criterion": "Buyer words, short sentences, no slop.",
+          "id": "plain_words",
+          "weight": 35
+        },
+        {
+          "criterion": "Subject line promises exactly what the message delivers.",
+          "id": "subject_truth",
+          "weight": 25
+        }
+      ],
+      "id": "clarity",
+      "name": "Clarity",
+      "summary": "A busy buyer understands it in one pass.",
+      "weight": 15
+    },
+    {
+      "components": [
+        {
+          "criterion": "One small next step is asked or confirmed.",
+          "id": "next_step",
+          "weight": 45
+        },
+        {
+          "criterion": "Owner and date are named on both sides.",
+          "id": "owner_date",
+          "weight": 35
+        },
+        {
+          "criterion": "Each follow-up adds proof, an answer or a smaller ask.",
+          "id": "followup_value",
+          "weight": 20
+        }
+      ],
+      "id": "momentum",
+      "name": "Momentum",
+      "summary": "The deal has a next step, an owner and a date.",
+      "weight": 10
+    },
+    {
+      "components": [
+        {
+          "criterion": "What is offered, for whom, at what honest price.",
+          "id": "offer_clarity",
+          "weight": 40
+        },
+        {
+          "criterion": "Features are tied to the named problem, not listed.",
+          "id": "outcome_link",
+          "weight": 35
+        },
+        {
+          "criterion": "The free line stays whole; offers are additional.",
+          "id": "free_line",
+          "weight": 25
+        }
+      ],
+      "id": "value",
+      "name": "Value",
+      "summary": "Outcome priced honestly against the problem's cost.",
+      "weight": 15
+    },
+    {
+      "components": [
+        {
+          "criterion": "The ask is small and answerable in one reply.",
+          "id": "ask_size",
+          "weight": 40
+        },
+        {
+          "criterion": "Price, terms and effort to start are visible.",
+          "id": "friction_named",
+          "weight": 35
+        },
+        {
+          "criterion": "Opt-out and no are easy, honored and final.",
+          "id": "exit_respected",
+          "weight": 25
+        }
+      ],
+      "id": "conversion",
+      "name": "Conversion",
+      "summary": "Easy to say yes, easy to say no, both respected.",
+      "weight": 10
+    }
+  ],
+  "note": "Weights sum to 100 across dimensions and inside each dimension. Scores estimate quality against written criteria; they do not predict replies, closes or revenue.",
+  "version": 1
+}

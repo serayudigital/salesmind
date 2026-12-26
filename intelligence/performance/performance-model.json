@@ -1,0 +1,15 @@
+{
+  "layer": "performance",
+  "metrics": [
+    "replies and opt-outs per sequence",
+    "stage conversion and cycle length",
+    "win rate by segment",
+    "forecast against counted stage history"
+  ],
+  "question": "How are pipeline counts read back as decisions?",
+  "rules": [
+    "Compare stages and sequences to the team's own baseline, never to an invented benchmark.",
+    "Reply rate without opt-outs beside it is vanity; win rate without cycle length is half a story.",
+    "Small samples are named small. One closed deal is an anecdote with a signature."
+  ]
+}

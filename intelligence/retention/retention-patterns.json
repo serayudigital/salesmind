@@ -1,0 +1,15 @@
+{
+  "layer": "retention",
+  "question": "Why does a buyer stay, renew and expand?",
+  "rules": [
+    "Retention in sales is the problem staying solved after signature.",
+    "Onboarding is where the promise is kept or quietly broken; measure time to first value.",
+    "Expansion follows earned trust and a new named problem, never a quota looking for a home.",
+    "Trust decays silently: unanswered tickets, surprise renewals, price changes without warning."
+  ],
+  "signals": [
+    "renewals without a rescue discount",
+    "support questions turning into expansion problems",
+    "customers who can name the outcome in their own words"
+  ]
+}

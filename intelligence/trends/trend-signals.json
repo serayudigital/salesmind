@@ -1,0 +1,14 @@
+{
+  "layer": "trends",
+  "question": "Which accounts are worth approaching now, and how would we know without scraping?",
+  "rules": [
+    "Signals come from the team's own CRM, support queue, renewals and public pages read by hand.",
+    "A trigger is an observed change - new site, new leader, new product - not a purchased intent score.",
+    "Timing decay is real: a trigger older than a quarter is history, not urgency."
+  ],
+  "signals": [
+    "accounts asking support the problem the offer solves",
+    "renewals and expansions already in the CRM",
+    "public changes the team observed and dated"
+  ]
+}

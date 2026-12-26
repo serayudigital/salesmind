@@ -1,0 +1,11 @@
+{
+  "families_file": "shared/knowledge/hooks.json",
+  "layer": "hooks",
+  "question": "What must the subject line and first two lines carry?",
+  "rules": [
+    "Relevance before identity: the observed trigger or problem opens, the company introduces itself after.",
+    "Specific beats clever: the workflow, the place, the deciding difference.",
+    "A number in an opening is a count the seller can show, dated and consented.",
+    "Subject lines tell the truth. Fake Re: and Fwd: fail validation."
+  ]
+}

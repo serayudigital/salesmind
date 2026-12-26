@@ -1,0 +1,27 @@
+{
+  "author": {
+    "name": "Serayu Digital",
+    "url": "https://github.com/serayudigital"
+  },
+  "description": "Sales intelligence and agent skills for Claude: a brand-memory-backed orchestrator, seven-dimension scoring for fit, problem, trust, clarity and momentum, ICP and qualification, honest outreach and discovery, proposals and pricing, pipeline and forecast from your own numbers, and a quality control pipeline that runs before anything ships.",
+  "homepage": "https://github.com/serayudigital/salesmind",
+  "keywords": [
+    "sales",
+    "outreach",
+    "discovery",
+    "qualification",
+    "pipeline",
+    "forecast",
+    "crm",
+    "proposal",
+    "pricing",
+    "negotiation",
+    "retention",
+    "scoring",
+    "trust"
+  ],
+  "license": "MIT",
+  "name": "salesmind",
+  "repository": "https://github.com/serayudigital/salesmind",
+  "version": "1.0.0"
+}
